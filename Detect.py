@@ -11,7 +11,7 @@ from PIL import Image, ImageTk
 # ============================================================
 # CONFIGURATION
 # ============================================================
-CAMERA_ID = 0
+CAMERA_ID = 1
 DEFAULT_BAUDRATE = "115200"
 
 MIN_AREA = 1000
